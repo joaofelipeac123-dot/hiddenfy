@@ -1,0 +1,1 @@
+ALTER TABLE public.connections ADD COLUMN published_mapping jsonb;
